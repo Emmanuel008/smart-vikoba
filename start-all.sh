@@ -83,7 +83,7 @@ cleanup() {
 trap cleanup SIGINT SIGTERM
 
 echo "=========================================="
-echo "🚀 Starting Chama Application"
+echo "Starting Chama Application"
 echo "=========================================="
 
 # Check prerequisites
@@ -215,24 +215,24 @@ fi
 # Display status
 echo ""
 echo "=========================================="
-echo "🎉 Chama Application Started Successfully!"
+echo "Chama Application Started Successfully!"
 echo "=========================================="
 echo ""
-echo "📊 Services Status:"
-echo "  • Database (MySQL):     ✅ Running on port 3306"
-echo "  • Backend (Spring Boot): ✅ Running on port 8080"
-echo "  • Frontend (React):     ✅ Running on port 3000"
+echo "Services Status:"
+echo "  • Database (MySQL):     Running on port 3306"
+echo "  • Backend (Spring Boot): Running on port 8080"
+echo "  • Frontend (React):     Running on port 3000"
 echo ""
-echo "🌐 Access URLs:"
+echo "Access URLs:"
 echo "  • Frontend:  http://localhost:3000"
 echo "  • Backend:   http://localhost:8080/api"
 echo "  • Health:    http://localhost:8080/api/actuator/health"
 echo ""
-echo "📝 Logs:"
+echo "Logs:"
 echo "  • Backend:   tail -f backend.log"
 echo "  • Frontend:  tail -f frontend.log"
 echo ""
-echo "🛑 To stop all services: Press Ctrl+C"
+echo "To stop all services: Press Ctrl+C"
 echo ""
 
 # Keep script running and monitor services

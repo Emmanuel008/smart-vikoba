@@ -1,8 +1,8 @@
-# 🏦 Smart Contract Chama - Decentralized Savings Groups
+# Smart Contract Chama - Decentralized Savings Groups
 
 A complete full-stack application for managing decentralized savings groups (chamas) using smart contracts, Spring Boot backend, and React frontend.
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Option 1: Start Everything (Recommended)
 ```bash
@@ -22,7 +22,7 @@ A complete full-stack application for managing decentralized savings groups (cha
 ./stop-all.sh
 ```
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Java 17+** - For Spring Boot backend
 - **Maven 3.6+** - For building backend
@@ -30,7 +30,7 @@ A complete full-stack application for managing decentralized savings groups (cha
 - **MySQL 8.0+** - For database
 - **Git** - For version control
 
-## 🛠️ Installation
+## Installation
 
 ### 1. Clone Repository
 ```bash
@@ -70,18 +70,18 @@ cd contracts
 npm install
 ```
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 smartcontractchama/
-├── 📁 frontend/          # React frontend
+├── frontend/             # React frontend
 │   ├── src/
 │   │   ├── components/   # React components
 │   │   ├── contexts/     # Wallet context
 │   │   ├── services/     # API services
 │   │   └── types/        # TypeScript types
 │   └── package.json
-├── 📁 backend/           # Spring Boot backend
+├── backend/              # Spring Boot backend
 │   ├── src/main/java/
 │   │   ├── controller/   # REST controllers
 │   │   ├── service/      # Business logic
@@ -89,17 +89,17 @@ smartcontractchama/
 │   │   ├── entity/       # JPA entities
 │   │   └── dto/          # Data transfer objects
 │   └── pom.xml
-├── 📁 contracts/         # Smart contracts
+├── contracts/            # Smart contracts
 │   ├── ChamaGroup.sol    # Main contract
 │   ├── package.json
 │   └── hardhat.config.js
-├── 🚀 start-all.sh       # Start everything
-├── 🚀 start-dev.sh       # Start dev mode
-├── 🛑 stop-all.sh        # Stop everything
-└── 📊 setup-database.sh  # Database setup
+├── start-all.sh          # Start everything
+├── start-dev.sh          # Start dev mode
+├── stop-all.sh           # Stop everything
+└── setup-database.sh     # Database setup
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Database Configuration
 - **Host**: localhost:3306
@@ -117,7 +117,7 @@ smartcontractchama/
 - **URL**: http://localhost:3000
 - **API Integration**: Connects to backend API
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Groups
 - `POST /api/groups` - Create new group
@@ -134,7 +134,7 @@ smartcontractchama/
 - Payout distribution
 - Real-time balance updates
 
-## 🔐 Smart Contract Features
+## Smart Contract Features
 
 ### ChamaGroup.sol
 - **Group Creation**: Deploy new savings groups
@@ -149,35 +149,35 @@ smartcontractchama/
 - **Celo**: Alternative network (Chain ID: 42220)
 - **Hardhat**: Local development
 
-## 🎯 Features
+## Features
 
 ### Frontend Features
-- ✅ Wallet connection (MetaMask)
-- ✅ Group creation and management
-- ✅ Member dashboard
-- ✅ Contribution tracking
-- ✅ Payout management
-- ✅ Real-time updates
-- ✅ Responsive design
+- Wallet connection (MetaMask)
+- Group creation and management
+- Member dashboard
+- Contribution tracking
+- Payout management
+- Real-time updates
+- Responsive design
 
 ### Backend Features
-- ✅ REST API with Spring Boot
-- ✅ MySQL database integration
-- ✅ Smart contract integration
-- ✅ Member management
-- ✅ Contribution tracking
-- ✅ Payout processing
-- ✅ CORS configuration
+- REST API with Spring Boot
+- MySQL database integration
+- Smart contract integration
+- Member management
+- Contribution tracking
+- Payout processing
+- CORS configuration
 
 ### Smart Contract Features
-- ✅ Decentralized group logic
-- ✅ Secure contribution handling
-- ✅ Automated payout distribution
-- ✅ Member verification
-- ✅ Cycle management
-- ✅ Emergency functions
+- Decentralized group logic
+- Secure contribution handling
+- Automated payout distribution
+- Member verification
+- Cycle management
+- Emergency functions
 
-## 🚦 Development
+## Development
 
 ### Start Development
 ```bash
@@ -203,7 +203,7 @@ tail -f frontend.log
 ./stop-all.sh
 ```
 
-## 🧪 Testing
+## Testing
 
 ### Backend Tests
 ```bash
@@ -223,7 +223,7 @@ cd contracts
 npx hardhat test
 ```
 
-## 📦 Deployment
+## Deployment
 
 ### Backend Deployment
 ```bash
@@ -245,7 +245,7 @@ cd contracts
 npx hardhat run scripts/deploy.js --network polygon
 ```
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -281,7 +281,7 @@ npx hardhat run scripts/deploy.js --network polygon
    ./setup-database.sh
    ```
 
-## 📊 Monitoring
+## Monitoring
 
 ### Health Checks
 - **Backend**: http://localhost:8080/api/actuator/health
@@ -291,7 +291,7 @@ npx hardhat run scripts/deploy.js --network polygon
 - **Backend**: `backend.log`
 - **Frontend**: `frontend.log`
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -299,11 +299,11 @@ npx hardhat run scripts/deploy.js --network polygon
 4. Test thoroughly
 5. Submit a pull request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
 
-## 🆘 Support
+## Support
 
 For support and questions:
 - Create an issue in the repository
@@ -312,4 +312,4 @@ For support and questions:
 
 ---
 
-**Happy Coding! 🚀**# smart-vikoba
+**Happy Coding!** - Smart Contract Chama

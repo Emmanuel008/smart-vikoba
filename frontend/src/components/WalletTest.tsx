@@ -15,49 +15,102 @@ const WalletTest: React.FC = () => {
     
     // Test 1: Check if window.ethereum exists
     if (typeof window.ethereum === 'undefined') {
-      addResult('❌ window.ethereum is not available - MetaMask not installed');
+      addResult('[ERROR] window.ethereum is not available - MetaMask not installed');
       return;
     }
-    addResult('✅ window.ethereum is available');
+    addResult('[SUCCESS] window.ethereum is available');
 
     // Test 2: Check if connectWallet function exists
     if (typeof connectWallet !== 'function') {
-      addResult('❌ connectWallet function is not available');
+      addResult('[ERROR] connectWallet function is not available');
       return;
     }
-    addResult('✅ connectWallet function is available');
+    addResult('[SUCCESS] connectWallet function is available');
 
     // Test 3: Try to connect
     try {
-      addResult('🔄 Attempting to connect wallet...');
+      addResult('[INFO] Attempting to connect wallet...');
       await connectWallet();
-      addResult('✅ Wallet connection successful!');
+      addResult('[SUCCESS] Wallet connection successful!');
     } catch (err) {
-      addResult(`❌ Wallet connection failed: ${err}`);
+      addResult(`[ERROR] Wallet connection failed: ${err}`);
     }
   };
 
   return (
-    <Box sx={{ p: 4, maxWidth: 600, margin: '0 auto' }}>
-      <Typography variant="h4" gutterBottom>
+    <Box sx={{ 
+      p: 4, 
+      maxWidth: 800, 
+      margin: '0 auto',
+      backgroundColor: '#fafafa',
+      borderRadius: 2,
+      boxShadow: '0 2px 8px rgba(0,0,0,0.1)'
+    }}>
+      <Typography 
+        variant="h4" 
+        gutterBottom
+        sx={{ 
+          color: '#1976d2',
+          fontWeight: 600,
+          textAlign: 'center',
+          mb: 4
+        }}
+      >
         Wallet Connection Test
       </Typography>
       
-      <Box sx={{ mb: 3 }}>
-        <Typography variant="h6" gutterBottom>Current Status:</Typography>
-        <Typography>Connected: {walletConnection.isConnected ? '✅ Yes' : '❌ No'}</Typography>
-        <Typography>Address: {walletConnection.address || 'None'}</Typography>
-        <Typography>Chain ID: {walletConnection.chainId || 'None'}</Typography>
-        <Typography>Loading: {isLoading ? '✅ Yes' : '❌ No'}</Typography>
-        {error && <Alert severity="error" sx={{ mt: 1 }}>Error: {error}</Alert>}
+      <Box sx={{ 
+        mb: 4,
+        p: 3,
+        backgroundColor: 'white',
+        borderRadius: 2,
+        border: '1px solid #e0e0e0'
+      }}>
+        <Typography 
+          variant="h6" 
+          gutterBottom
+          sx={{ 
+            color: '#424242',
+            fontWeight: 500,
+            mb: 2
+          }}
+        >
+          Current Status
+        </Typography>
+        <Box sx={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 2 }}>
+          <Typography sx={{ color: '#666' }}>
+            <strong>Connected:</strong> {walletConnection.isConnected ? 'Yes' : 'No'}
+          </Typography>
+          <Typography sx={{ color: '#666' }}>
+            <strong>Loading:</strong> {isLoading ? 'Yes' : 'No'}
+          </Typography>
+          <Typography sx={{ color: '#666', gridColumn: '1 / -1' }}>
+            <strong>Address:</strong> {walletConnection.address || 'None'}
+          </Typography>
+          <Typography sx={{ color: '#666', gridColumn: '1 / -1' }}>
+            <strong>Chain ID:</strong> {walletConnection.chainId || 'None'}
+          </Typography>
+        </Box>
+        {error && <Alert severity="error" sx={{ mt: 2 }}>Error: {error}</Alert>}
       </Box>
 
-      <Box sx={{ mb: 3 }}>
+      <Box sx={{ 
+        mb: 4,
+        display: 'flex',
+        gap: 2,
+        flexWrap: 'wrap',
+        justifyContent: 'center'
+      }}>
         <Button 
           variant="contained" 
           onClick={testWalletConnection}
           disabled={isLoading}
-          sx={{ mr: 2 }}
+          sx={{ 
+            minWidth: 200,
+            height: 48,
+            fontSize: '1rem',
+            fontWeight: 500
+          }}
         >
           {isLoading ? <CircularProgress size={20} /> : 'Test Wallet Connection'}
         </Button>
@@ -66,7 +119,12 @@ const WalletTest: React.FC = () => {
           variant="outlined" 
           onClick={connectWallet}
           disabled={isLoading}
-          sx={{ mr: 2 }}
+          sx={{ 
+            minWidth: 150,
+            height: 48,
+            fontSize: '1rem',
+            fontWeight: 500
+          }}
         >
           Connect Wallet
         </Button>
@@ -75,27 +133,78 @@ const WalletTest: React.FC = () => {
           variant="outlined" 
           onClick={disconnectWallet}
           disabled={isLoading}
+          sx={{ 
+            minWidth: 150,
+            height: 48,
+            fontSize: '1rem',
+            fontWeight: 500
+          }}
         >
           Disconnect Wallet
         </Button>
       </Box>
 
       <Box>
-        <Typography variant="h6" gutterBottom>Test Results:</Typography>
+        <Typography 
+          variant="h6" 
+          gutterBottom
+          sx={{ 
+            color: '#424242',
+            fontWeight: 500,
+            mb: 2
+          }}
+        >
+          Test Results
+        </Typography>
         <Box sx={{ 
-          backgroundColor: '#f5f5f5', 
-          p: 2, 
-          borderRadius: 1, 
-          maxHeight: 300, 
+          backgroundColor: '#f8f9fa', 
+          p: 3, 
+          borderRadius: 2, 
+          maxHeight: 400, 
           overflow: 'auto',
           fontFamily: 'monospace',
-          fontSize: '0.875rem'
+          fontSize: '0.875rem',
+          border: '1px solid #e0e0e0',
+          '&::-webkit-scrollbar': {
+            width: '8px',
+          },
+          '&::-webkit-scrollbar-track': {
+            backgroundColor: '#f1f1f1',
+            borderRadius: '4px',
+          },
+          '&::-webkit-scrollbar-thumb': {
+            backgroundColor: '#c1c1c1',
+            borderRadius: '4px',
+          },
+          '&::-webkit-scrollbar-thumb:hover': {
+            backgroundColor: '#a8a8a8',
+          }
         }}>
           {testResults.length === 0 ? (
-            <Typography color="text.secondary">No tests run yet. Click "Test Wallet Connection" to start.</Typography>
+            <Typography 
+              color="text.secondary"
+              sx={{ 
+                fontStyle: 'italic',
+                textAlign: 'center',
+                py: 2
+              }}
+            >
+              No tests run yet. Click "Test Wallet Connection" to start.
+            </Typography>
           ) : (
             testResults.map((result, index) => (
-              <div key={index}>{result}</div>
+              <Box 
+                key={index}
+                sx={{ 
+                  py: 0.5,
+                  borderBottom: index < testResults.length - 1 ? '1px solid #e0e0e0' : 'none',
+                  '&:hover': {
+                    backgroundColor: 'rgba(0,0,0,0.02)'
+                  }
+                }}
+              >
+                {result}
+              </Box>
             ))
           )}
         </Box>
