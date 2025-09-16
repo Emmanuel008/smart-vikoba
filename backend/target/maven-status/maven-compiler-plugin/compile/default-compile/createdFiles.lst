@@ -1,0 +1,16 @@
+com/chama/backend/repository/MemberRepository.class
+com/chama/backend/dto/PayoutDto.class
+com/chama/backend/entity/Group.class
+com/chama/backend/controller/GroupController.class
+com/chama/backend/entity/Member.class
+com/chama/backend/repository/ContributionRepository.class
+com/chama/backend/service/Web3Service.class
+com/chama/backend/service/GroupService.class
+com/chama/backend/ChamaBackendApplication.class
+com/chama/backend/entity/Payout.class
+com/chama/backend/dto/MemberDto.class
+com/chama/backend/repository/PayoutRepository.class
+com/chama/backend/repository/GroupRepository.class
+com/chama/backend/dto/GroupDto.class
+com/chama/backend/dto/ContributionDto.class
+com/chama/backend/entity/Contribution.class

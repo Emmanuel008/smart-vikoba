@@ -1,0 +1,55 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+spring:
+  application:
+    name: chama-backend
+  
+  datasource:
+    url: jdbc:mysql://localhost:3306/chama_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: Emma@2025
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
+    open-in-view: false
+    
+  security:
+    user:
+      name: admin
+      password: admin123
+
+# Web3 Configuration
+web3:
+  ethereum:
+    rpc-url: https://polygon-rpc.com
+    network-id: 137
+    gas-price: 20000000000
+    gas-limit: 3000000
+
+# Logging
+logging:
+  level:
+    com.chama: DEBUG
+    org.springframework.web: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+
+# Management endpoints
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: always

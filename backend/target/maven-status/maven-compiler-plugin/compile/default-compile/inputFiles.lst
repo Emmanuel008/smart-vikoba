@@ -1,0 +1,16 @@
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/ChamaBackendApplication.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/dto/MemberDto.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/entity/Member.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/dto/GroupDto.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/service/Web3Service.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/dto/ContributionDto.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/dto/PayoutDto.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/repository/PayoutRepository.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/entity/Payout.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/repository/GroupRepository.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/service/GroupService.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/repository/ContributionRepository.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/entity/Group.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/repository/MemberRepository.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/entity/Contribution.java
+/Users/admin/smartcontractchama/backend/src/main/java/com/chama/backend/controller/GroupController.java

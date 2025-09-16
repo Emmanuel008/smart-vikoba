@@ -1,0 +1,32 @@
+{
+  "name": "web-chama-frontend",
+  "version": "1.0.0",
+  "description": "Web Chama - Frontend-only savings group platform",
+  "main": "frontend/src/index.js",
+  "scripts": {
+    "start": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "test": "cd frontend && npm test",
+    "install-deps": "cd frontend && npm install",
+    "dev": "cd frontend && npm start",
+    "serve": "cd frontend && npm run build && npx serve -s build -l 3000"
+  },
+  "keywords": [
+    "react",
+    "frontend",
+    "savings",
+    "chama",
+    "ui",
+    "typescript",
+    "material-ui"
+  ],
+  "author": "Web Chama Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/web-chama"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
